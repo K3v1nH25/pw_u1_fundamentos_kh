@@ -87,10 +87,106 @@
             <li>Quinto</li>
         </ol>
 
+        <em>
+            <li>juegos de matematicas</li>
+        </em>
+        <br>
+        <hr>
+
         <!---->
         <!--Tablas-->
-        
 
+        <!--debo declarar dos elemntos html principlaes "th" y el "tb"-->
+        <!-- siempre primeor se declara la fila con "tr" y de ahi la columna con "th"-->
+        <!--el border es para que se haga el cuadro (el borde del cuadro se visualiza)-->
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Apellido</th>
+                    <th>Cedula</th>
+                    <th>Accion</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th>Kevin</th>
+                    <th>Hurtado</th>
+                    <th>123456789</th>
+                    <th><button>Editar</button></th>
+                </tr>
+                <tr>
+                    <th>Andres</th>
+                    <th>Lara</th>
+                    <th>147852369</th>
+                    <th><button>Editar</button></th>
+                </tr>
+                <tr>
+                    <th>Maruja</th>
+                    <th>Mena</th>
+                    <th>159786452</th>
+                    <th><button>Editar</button></th>
+                </tr>
+                <tr>
+                    <th>Wilson</th>
+                    <th>Hurtado</th>
+                    <th>357895127</th>
+                    <th><button>Editar</button></th>
+                </tr>
+            </tbody>
+        </table>
+        <hr>
+
+        <!-- Contenedores HTML-->
+
+        <div>
+            <button>Actulizar</button>
+            <button>Eliminar</button>
+            <button>Guardar</button>
+        </div>
+
+        <!--header, body, nav section -->
+        <hr>
+
+        <!--FORMULARIOS-->
+        <!--cONJUNTOS DE ELEMNTOS QUE SIRVE PARA PRESENTAR O CAPTURAR INFORMACIÓN-->
+        <!--label -->
+        <!--Ingreso de informacion: IMPUT, el imput tiene varios tipos se debe elegir el correcto  -->
+        <!-- con "id"  se le da un identificador al elemnto html que te ayuda a referenciarle -->
+        <!--Primero ingresamos un "ID" al input luego ese id le agregamos al for del label-->
+        <!--En el accion va la URL de la API ademas hace la accion en el boton-->
+        
+        <form action="https://www.google.com">
+            <h1>Estudiante </h1>
+            <label for="id_nombre">Nombre:</label>
+            <input id="id_nombre" type="text">
+
+            <label for="id_email">Email:</label>
+            <input id="id_email" type="email">
+
+            <label for="id_fecha">Fecha:</label>
+            <input id="id_fecha" type="date">
+
+            <label for="id_password">Contraseña:</label>
+            <input id="id_password" type="password">
+
+            <button >Guardar</button>
+        </form>
+
+        <hr>
+
+        <!--MULTIMEDIA-->
+        <!--"scr" la ruta de la imagen -->
+        <!--"alt" mensaje que nos mostrara si no se muestra la imagen -->
+        <!--el widgth(Ancho) y el height va en el css pero si lo ponemos es en pixeles-->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQ_xNxKthWHTv77GRWn4kLO7u9ugiN_V0TZA&s" alt="No se pudo presentar la imagen" width="200" height="200">
+        <img src="./img/stat-pikachu.png" alt="No se pudo presentar la imagen" width="200" height="200">
+
+        <video controls>
+            <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4"></video>
+
+        <hr>
+        
     </section>
     <aside></aside>
     <footer>
