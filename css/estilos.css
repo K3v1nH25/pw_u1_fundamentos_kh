@@ -1,0 +1,23 @@
+       h1 {
+           color: red;
+           background-color: blue;
+           border: 1px solid black;
+           width: 600px;
+           height: 90px;
+
+       }
+
+       h2 {
+           color: #0F5E24;
+           background-color: rgb(94, 132, 236);
+           font-family: 'Times New Roman', Times, serif;
+           font-size: 40px;
+           margin-top: 50px;
+           margin-bottom: 30px;
+           border-bottom: 2px solid yellow;
+       }
+
+       p {
+           background-color: red;
+           font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+       }
