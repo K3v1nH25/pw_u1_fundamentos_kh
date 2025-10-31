@@ -1,0 +1,41 @@
+/* 2.Selector por CLASE*/
+
+.titulos {
+    color: red;
+    font-size: 30px;
+    background: blue;
+}
+
+/* 3.Selector por ID*/
+#id_titulo {
+    color: black;
+    background: red;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* 4.Selector PSEUDO CLASE (EVENTOS)*/
+i:hover {
+    color: blue;
+    font-size: 50px;
+}
+
+input:focus {
+    
+    border: 2px solid yellow;
+    background: red;
+}
+
+/* 5.Selector por ATRIBUTO*/
+
+[id] {
+    color: brown;
+    font-size: 40px;
+}
+
+img[alt*="uce"] {
+    width: 80px;
+    height: 50px;
+    
+}
+
+/* 6.Universal*/
