@@ -7,7 +7,6 @@ function mostrarDisplay(valor){
 }
 
 function seleccionarOperacion(op){
-    // guarda primer número y el operador, limpia display para el segundo número
     let elemento = document.getElementById('display');
     num1 = parseFloat(elemento.innerText) || 0;
     operador = op;
@@ -31,7 +30,7 @@ function resultado(){
     let res;
     if (operador === '+') res = sumar(num1, num2);
     else if (operador === '-') res = restar(num1, num2);
-    else return; // otros operadores no implementados aquí
+    else return; 
 
     elemento.innerText = res;
     num1 = res;
