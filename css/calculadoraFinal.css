@@ -1,0 +1,48 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; /*header nav y seccion y footer los hace columna */
+    
+}
+
+#calculadora {
+    display: grid; /*viene siempre con el grid columns y rows*/
+    grid-template-columns: 75px 75px 75px 75px ; /*cuantas columnas quiero, ahi hay 4 cuadros*/
+    grid-template-rows: 75px 75px 75px 75px 75px 75px ; /*cuantas filas quiero*/
+    background: #4a4aee;/*Pinta todo*/
+    border-radius: 15px; /*hace el borde que tenga una curva*/
+    padding: 25px; /*sepracion de divs*/
+}
+
+#display {
+    grid-column: span 4; /*hace que ocupe las 4 columnas en grid*/
+    border: 1px solid black;
+    background: rgb(211, 208, 208);
+    text-align: right; /*El texto se apega mucho a la derecha*/ 
+    padding-top: 20px; 
+    padding-right: 20px; 
+    font-size: 30px;   
+    border-radius: 15px; 
+}
+
+.colum-2 {
+    grid-column: span 2; /*hizo que el igual se aumente dos espacios*/
+    
+}
+
+button {
+    cursor: pointer;
+    margin: 5px; /*sepracion de elementos */
+    border-radius: 35px;
+    border: none;
+    background: rgb(226, 147, 82);
+    font-size: 25px;
+    color: white;
+    font-family: digital-7;
+}
+
+button:active {
+    background: blue;
+}
+
