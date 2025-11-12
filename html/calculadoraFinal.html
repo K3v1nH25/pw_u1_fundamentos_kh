@@ -1,46 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CALCULADORA</title>
-    <link rel="stylesheet" href="../css/calculadoraFinal.css">
+    <link rel="stylesheet" href="../css/calculadoraFinal.css" />
     <script src="../js/calculadoraFinal.js"></script>
+  </head>
 
-</head>
-
-<body>
+  <body>
     <div class="container">
-        <header>Calculadora </header>
-        <nav>Barra de Navegacion</nav>
-        <section>
-            <div id="calculadora">
-                <!--label id="display" for="">0+1=1</label>-->
-                <div id="display"></div>
-                <button onclick="mostrarDisplay('C')">&copy;</button>
-                <button onclick="mostrarDisplay(9)">&larr;</button>
-                <button onclick="mostrarDisplay('%')">%</button>
-                <button onclick="mostrarDisplay('/')">/</button>
-                <button onclick="mostrarDisplay(7)">7</button>
-                <button onclick="mostrarDisplay(8)">8</button>
-                <button onclick="mostrarDisplay(9)">9</button>
-                <button onclick="mostrarDisplay('*')">*</button>
-                <button onclick="mostrarDisplay(4)">4</button>
-                <button onclick="mostrarDisplay(5)">5</button>
-                <button onclick="mostrarDisplay(6)">6</button>
-                <button onclick="mostrarDisplay('-')">-</button>
-                <button onclick="mostrarDisplay(1)">1</button>
-                <button onclick="mostrarDisplay(2)">2</button>
-                <button onclick="mostrarDisplay(3)">3</button>
-                <button onclick="mostrarDisplay('+')">+</button>
-                <button onclick="mostrarDisplay(0)">0</button>
-                <button>.</button>
-                <button class="colum-2">=</button>
-            </div>
-        </section>
-        <footer>Pie</footer>
-    </div>
-</body>
+      <header>Calculadora</header>
+      <nav>Barra de Navegacion</nav>
+      <section>
+        <div id="calculadora">
+          <!--label id="display" for="">0+1=1</label>-->
+          <div id="display">0</div>
+          <button onclick="limpiar()">C</button>
+          <button onclick="borrar()">&larr;</button>
+          <button onclick="porcentaje()">%</button>
+          <button onclick="seleccionarOperacion('/')">/</button>
 
+          <button onclick="mostrarDisplay('7')">7</button>
+          <button onclick="mostrarDisplay('8')">8</button>
+          <button onclick="mostrarDisplay('9')">9</button>
+          <button onclick="seleccionarOperacion('*')">*</button>
+
+          <button onclick="mostrarDisplay('4')">4</button>
+          <button onclick="mostrarDisplay('5')">5</button>
+          <button onclick="mostrarDisplay('6')">6</button>
+          <button onclick="seleccionarOperacion('-')">-</button>
+
+          <button onclick="mostrarDisplay('1')">1</button>
+          <button onclick="mostrarDisplay('2')">2</button>
+          <button onclick="mostrarDisplay('3')">3</button>
+          <button onclick="seleccionarOperacion('+')">+</button>
+
+          <button onclick="mostrarDisplay('0')">0</button>
+          <button onclick="agregarPunto()">.</button>
+          <button class="colum-2" onclick="resultado()">=</button>
+        </div>
+      </section>
+      <footer>Pie</footer>
+    </div>
+  </body>
 </html>
