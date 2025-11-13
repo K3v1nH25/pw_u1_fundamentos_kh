@@ -1,0 +1,71 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+body {
+    background-color: bisque;
+
+}
+
+
+p:before {
+    content: attr(type);
+    /* con esto hace que el texto de nombre en el fomr aparezca*/
+    display: block;
+    /*esto hace que el elemento p hace que se ponga solo abajo de la palabra*/
+    font-size: 20px;
+    color: rgb(160, 90, 5);
+    margin-top: 35px; /*ponemos esta ves top porque si ponemos botton se mueve la caja de texto*/
+}
+
+input {
+    width: 270px;
+    border: none;
+    border-bottom: 2px solid black;
+    background: none;
+    color: rgb(238, 156, 57);
+}
+
+input:focus {
+    outline: none; /*permite que se borre el margen del cuadro*/
+    border-bottom: 3px solid rgb(240, 158, 57); /*permite que cuando sepone encima del cuadro se cambie con ese color y se vea mas grueso*/
+
+}
+
+.formulario {
+    background-color: rgb(216, 195, 173);
+    border-radius: 10px;
+    padding: 10px 30px;
+    box-shadow: 10px 30px rgb(97, 93, 89);
+
+}
+
+button {
+    background-color: black ;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+.boton {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* todo el contenido del div  se va al centro*/
+    align-items: center;
+}
+
+h2, header {
+
+    color: purple ;
+    border-bottom:  2px rgb(85, 2, 85);
+    font-size: 35px;
+
+}
+
+
+
+
+
