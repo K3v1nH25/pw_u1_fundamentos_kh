@@ -19,15 +19,26 @@
             <section>
                 <!--formulario con el FORM-->
                 <form action="">
-                    <h2>Ingrese un nuevo estudiante</h2>
-                    <p type="Nombre:"><input type="text"></p>
-                    <p type="Apellido:"><input type="text"></p>
-                    <p type="Fecha de nacimiento:"><input type="date"></p>
-                    <p type="Email:"><input type="email"></p>
-                    <p type="Password:"><input type="password"></p>
+                    <h2>Nuevo estudiante</h2>
+                    <div id="id_msj_error" class="msj_error"></div>
+
+                    <p type="Nombre:"><input id="id_nombre" type="text"><span id="id_error_nombre"
+                            class="error_asterisco"></span></p>
+
+                    <p type="Apellido:"><input id="id_apellido" type="text"><span id="id_error_apellido"
+                            class="error_asterisco"></span></p>
+
+                    <p type="Fecha de nacimiento:"><input id="id_fecha" type="date"><span id="id_error_fecha"
+                            class="error_asterisco"></span></p>
+
+                    <p type="Email:"><input id="id_email" type="email"><span id="id_error_email"
+                            class="error_asterisco"></span></p>
+
+                    <p type="Password:"><input id="id_password" type="password"><span id="id_error_password"
+                            class="error_asterisco"></span></p>
 
                     <div class="boton">
-                    <button onclick="">Guardar</button>
+                        <button onclick="guardar()">Guardar</button>
                     </div>
                 </form>
             </section>
