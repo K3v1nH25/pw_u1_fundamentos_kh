@@ -5,6 +5,7 @@ function guardar() {
 
 function validarCampos() {
     let nombre = document.getElementById("id_nombre").value;
+    
 
     if (nombre === "") {
         mostrarMensaje('Nombre necesario');

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/practica.css">
+</head>
+
+<body>
+    <div class="container">
+        
+        <div class="imagen">
+            <img src="/img/tarjeta.png" alt="Imagen no cargada">
+        </div>
+
+        <div class="formulario">
+            <header>
+                <h2>Payment Details</h2>
+            </header>
+            <nav></nav>
+            <section>
+                <p type="Cardholder Name"><input id="id_nombre" type="text"></p>
+                <p type="Card Number"><input id="id_numero_tarjeta" type="number"></p>
+
+                <div class="tablas">
+                    <p type="Exp Date"><input type="text" id="id_exp" placeholder="MM/YY" maxlength="5"
+                            pattern="(0[1-9]|1[0-2])\/\d{2}" required></p>
+                    <p type="CVV"><input id="id_cvv" type="number"></p>
+                </div>
+
+                <button onclick="guardar()">Confirm</button>
+            </section>
+            <footer></footer>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

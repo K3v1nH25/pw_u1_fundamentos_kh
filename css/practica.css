@@ -1,0 +1,67 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 40px;
+}
+
+.imagen {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    width: 300px;
+    height: 200px;
+    border-radius: 15px;
+    margin-top: 100px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 10px 30px;
+    margin-right: 200px ;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+header h2 {
+    margin: 0;
+    color: #555;
+    font-size: 24px;
+}
+
+p:before {
+    content: attr(type);
+    display: block;
+}
+
+button {
+    background: rgb(135, 135, 238);
+    border-radius: 5px;
+    padding: 5px 20px;
+    align-self: center;
+}
+
+.tablas {
+    display: flex;
+    gap: 20px;
+    
+}
+
+
+
